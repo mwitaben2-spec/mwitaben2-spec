@@ -26,6 +26,6 @@ I am a **Geospatial Engineering Graduate** who builds at the intersection of spa
 - 🗺️ Integrating spatial intelligence into large language model workflows.
 - 🎓 Applying my Engineering background to solve scalable software challenges.
 
-📫 **How to reach me:** [Your Email or LinkedIn Link]
+📫 **How to reach me:** mwitaben2@gmail
 
 
